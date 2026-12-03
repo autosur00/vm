@@ -154,7 +154,7 @@ source build also needs CMake, a C/C++ compiler, and libclang with its headers.
 ```sh
 cargo build --release --locked
 cargo test --locked
-scripts/benchmark-boot.py --binary ./target/release/hanzo-vm --runs 10 > boot.csv
+uv run scripts/benchmark-boot.py --binary ./target/release/hanzo-vm --runs 10 > boot.csv
 ```
 
 The script creates a temporary disk checkpoint, warms both boot paths, and
