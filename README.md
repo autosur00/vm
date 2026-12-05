@@ -147,9 +147,10 @@ hanzo-vm checkpoint delete myenv
 
 ### Boot benchmark
 
-Run this on a supported KVM or Apple Silicon host with Python 3 and
-`/usr/bin/time` (GNU time on Linux). Use the native VM setup above. A
-source build also needs CMake, a C/C++ compiler, and libclang with its headers.
+Run this on a Linux host with read/write access to `/dev/kvm` or on Apple
+Silicon macOS. Install [uv](https://docs.astral.sh/uv/getting-started/installation/),
+Python 3, and `/usr/bin/time` (GNU time on Linux). Use the native VM setup above.
+A source build also needs CMake, a C/C++ compiler, and libclang with its headers.
 
 ```sh
 cargo build --release --locked
